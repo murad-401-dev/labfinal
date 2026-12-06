@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@lib.com",
+    "password": "$2a$10$OWfD9U4v.ou7SR0vN8Jt6erteCReoEGhNR40EmidT9ldnCN9f4NnK",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Member One",
+    "email": "member1@lib.com",
+    "password": "$2a$10$.bJ2vdfVTlRxSIPFv9JZVudxLZzuj.zNDuD/vDk/JAuUR7zIuGP1e",
+    "role": "member"
+  },
+  {
+    "id": 3,
+    "name": "Member Two",
+    "email": "member2@lib.com",
+    "password": "$2a$10$mgN/Cuz1yHMitrk.Nn3k.ObX0fLU1TQL0hzFSfMCLN685uinmPRxm",
+    "role": "member"
+  },
+  {
+    "id": 4,
+    "name": "Member Three",
+    "email": "member3@lib.com",
+    "password": "$2a$10$0mIvLGFbCX/0Kfb8RFPHuOg3V1Sv.Q8cjKXrcj9v.BdX7uWag8f0O",
+    "role": "member"
+  }
+]
